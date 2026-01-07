@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeySystem - Secure Scripts</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <style>
+        .warning-box {
+            background-color: rgba(239, 68, 68, 0.1);
+            border: 1px solid #ef4444;
+            color: #ef4444;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-box">
+            <h1>KeySystem</h1>
+
+            <!-- Warning Box as requested -->
+            <div class="warning-box">
+                <strong>WARNING:</strong> WE STORE YOUR ACCOUNT ON COOKIES, THERE IS NO DATABASE, SO DO NOT DELETE COOKIES IF YOU WANT TO SAVE YOUR ACCOUNT.
+            </div>
+            
+            <div id="login-form">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="login-username" placeholder="Enter username">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="login-password" placeholder="Enter password">
+                </div>
+                <button class="btn" style="width: 100%" onclick="login()">Login</button>
+                <div class="auth-toggle">
+                    Don't have an account? <a onclick="toggleAuth()">Register</a>
+                </div>
+            </div>
+
+            <div id="register-form" class="hidden">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="reg-username" placeholder="Choose username">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="reg-password" placeholder="Choose password">
+                </div>
+                <button class="btn" style="width: 100%" onclick="register()">Register</button>
+                <div class="auth-toggle">
+                    Already have an account? <a onclick="toggleAuth()">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cookie-banner" class="cookie-banner hidden">
+        <p class="cookie-text">We use cookies to secure your account and improve experience.</p>
+        <button class="btn btn-sm" onclick="acceptCookies()">Accept</button>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/server.js"
+    },
+    {
+      "source": "/raw/(.*)",
+      "destination": "/server.js"
+    },
+    {
+      "source": "/keysystem/(.*)",
+      "destination": "/server.js"
+    }
+  ]
+}
